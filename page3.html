@@ -1,0 +1,34 @@
+<html>
+<head>
+	<title>黃梓宇的網站(第三頁)</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+	<h1 style="text-align:center;">114年虎科電資學院各系人數統計</h1>
+	<canvas id="myChart" width="400" height="200"></canvas>
+
+	<script>
+		const ctx = document.getElementById('myChart');
+
+		new Chart(ctx, {
+			type: 'bar', 
+			data: {
+				labels: ['光電系', '資工系', '電子系', '電機系'],
+				datasets: [{
+					data: [107, 110, 55, 134],
+					borderWidth: 1,
+					backgroundColor: ['#36A2EB', '#FF6384', '#FFCE56', '#4BC0C0']
+				}]
+			},
+			options: {
+				scales: {
+					y: { beginAtZero: true }
+				}
+			}
+		});
+	</script>
+	<br><br>
+	<a href="index.html" style="padding:20px; background-color:#aaaaaa">回首頁</a>
+</body>
+</html>
